@@ -1,3 +1,4 @@
-The schedule is composed by two steps:
+The schedule is composed by three steps:
 1. [A first functionnal implementation in OpenGL](https://github.com/CorentinBerthelot/Simple3DEngine/projects/1) to show the features provided by the library and put in place the architecture.
 2. [A second implementation in Vulkan](https://github.com/CorentinBerthelot/Simple3DEngine/projects/2) to show the interopability between the two low level 3D API with few impact in the utilization of each implementation. 
+3. [The last step](https://github.com/CorentinBerthelot/Simple3DEngine/projects/3) will be an demonstration by different demos of the library's polyvalency.
