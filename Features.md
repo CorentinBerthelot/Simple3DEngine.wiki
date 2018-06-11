@@ -1,4 +1,4 @@
-This is the list of the features provided or will provide by the library:
+This is the list of the features provided or will provide by the library.
 ## Example
 * Feature -> **status**
 
